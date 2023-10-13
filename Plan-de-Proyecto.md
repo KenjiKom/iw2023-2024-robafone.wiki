@@ -32,6 +32,12 @@ En caso de conflicto referente a malas prácticas de trabajo, el equipo debe inf
 
 ## Selección de herramientas
 
-Control de versiones: GitHub
-IDE: IntelliJ IDEA
-Frameworks: Maven, Spring, 
+Control de versiones: 
+ · GitHub
+
+IDE: 
+ · IntelliJ IDEA
+
+Frameworks: 
+ · Maven 
+ · Spring 
