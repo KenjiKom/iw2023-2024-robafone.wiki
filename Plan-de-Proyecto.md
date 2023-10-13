@@ -28,7 +28,11 @@ El código realizado se considerará DONE cuando:
 
 ## Gestión de conflictos
 
-En caso de conflicto referente a malas prácticas de trabajo, el equipo debe informar tanto al profesor como al causante de la posibilidad de dejar el proyecto.
+A continuación, se expondrán los diferentes conflictos que se pueden dar durante el proyecto:
+
+1. En caso de conflicto referente a malas prácticas de trabajo, el equipo debe informar tanto al profesor como al causante de la posibilidad de dejar el proyecto. 
+2. Si uno de los integrantes desea abandonar el proyecto, es preferible que este avisé de su decisión lo antes posible, evitando posibles sorpresas.
+3. Si alguno de los integrantes deja de comunicarse en un plazo de 10 días, se comunicará de esto al profesor y se barajará su expulsión del grupo.
 
 ## Selección de herramientas
 
