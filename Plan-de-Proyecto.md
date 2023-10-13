@@ -12,7 +12,7 @@ Luis Fernando Torres Moya: Front-end Developer
 
 ## Periodicidad y ubicación de reuniones
 
-Reuniones semanales para exponer lo realizado durante esta y que se realizará en la siguiente.
+Reuniones semanales (domingo) para exponer lo realizado durante esta y que se realizará en la siguiente.
 Ubicación: Aplicación de mensajería Whatsapp y aplicación de video-llamadas Discord.
 
 ## Definición de DONE
