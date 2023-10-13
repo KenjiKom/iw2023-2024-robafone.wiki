@@ -33,11 +33,14 @@ En caso de conflicto referente a malas prácticas de trabajo, el equipo debe inf
 ## Selección de herramientas
 
 Control de versiones: 
- · GitHub
+ GitHub
 
 IDE: 
- · IntelliJ IDEA
+ IntelliJ IDEA
 
 Frameworks: 
- · Maven 
- · Spring 
+ Apache Maven, Spring, Vaadin.
+
+Despliegue de proyecto:
+ Amazon Web Services
+ 
