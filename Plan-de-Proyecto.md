@@ -12,6 +12,8 @@ Luis Fernando Torres Moya: Back-end Developer
 
 ## Periodicidad y ubicación de reuniones
 
+
+
 ## Definición de DONE
 
 ## Gestión de conflictos
