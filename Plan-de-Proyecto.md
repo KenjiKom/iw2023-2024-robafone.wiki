@@ -4,9 +4,9 @@
 
 Juan Carlos De León Amores: Scrum Master, Full-stack Developer
 
-Miguel Ángel Fernández Jiménez: Front-end Developer
+Miguel Ángel Fernández Jiménez: Back-end Developer
 
-Luis Fernando Torres Moya: Back-end Developer
+Luis Fernando Torres Moya: Front-end Developer
 
 (Dichos roles no son finales. Cada integrante puede ayudar o participar en ámbitos fuera de su rol)
 
