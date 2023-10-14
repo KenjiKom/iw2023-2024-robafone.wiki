@@ -12,7 +12,7 @@ Como se va a seguir una metodología agile, los roles no son finales (Cada integ
 
 ## Periodicidad y ubicación de reuniones
 
-1. Reuniones mensuales (primero de cada mes) donde se definen los requisitos a cumplir dicho mes.
+1. Reuniones mensuales (primero de cada mes) donde se definen los requisitos a cumplir dicho mes y se crean las historias de usuarios a realizar en el kanban propio de GitHub.
 
 2. Reuniones semanales (domingo) para exponer lo realizado durante esta y que se realizará en la siguiente.
 
