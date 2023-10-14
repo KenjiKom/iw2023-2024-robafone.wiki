@@ -12,7 +12,12 @@ Como se va a seguir una metodología agile, los roles no son finales (Cada integ
 
 ## Periodicidad y ubicación de reuniones
 
-Reuniones semanales (domingo) para exponer lo realizado durante esta y que se realizará en la siguiente.
+1. Reuniones mensuales (primero de cada mes) donde se definen los requisitos a cumplir dicho mes.
+
+2. Reuniones semanales (domingo) para exponer lo realizado durante esta y que se realizará en la siguiente.
+
+3. Reuniones ad hoc para resolver dudas espontaneas.
+
 Ubicación: Aplicación de mensajería Whatsapp y aplicación de video-llamadas Discord.
 
 ## Definición de DONE
