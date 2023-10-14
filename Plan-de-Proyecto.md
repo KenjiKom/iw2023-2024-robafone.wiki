@@ -25,6 +25,7 @@ El código realizado se considerará DONE cuando:
 4. Pase las diferentes pruebas unitarias, de integración, etc...
 3. Ha sido subido al repositorio de GitHub correctamente.
 4. Se ha revisado su funcionamiento frente al resto del equipo de desarrollo.
+5. Ha pasado todos los checks definidos por en el GitHub
 
 ## Gestión de conflictos
 
