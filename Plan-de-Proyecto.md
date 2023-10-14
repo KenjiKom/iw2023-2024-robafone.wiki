@@ -8,7 +8,7 @@ Miguel Ángel Fernández Jiménez: Back-end Developer
 
 Luis Fernando Torres Moya: Front-end Developer
 
-(Dichos roles no son finales. Cada integrante puede ayudar o participar en ámbitos fuera de su rol)
+Como se va a seguir una metodología agile, los roles no son finales (Cada integrante puede participar en todos los ámbitos del proyecto)
 
 ## Periodicidad y ubicación de reuniones
 
