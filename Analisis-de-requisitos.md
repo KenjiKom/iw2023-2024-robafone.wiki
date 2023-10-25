@@ -1,8 +1,7 @@
-# Modelo de Casos de Uso:
+# Modelo de Casos de Uso
 
-# Modelo conceptual:
+# Modelo conceptual
 
-# Modelo de interfaz de usuario y navegación:
-
+# Modelo de interfaz de usuario y navegación
 
 
