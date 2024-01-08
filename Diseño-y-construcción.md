@@ -1,4 +1,4 @@
-![](mcd.png)# C4 model
+# C4 model
 ## Diagrama de contexto C4
 (Plantuml/Context.png)
 ## Diagrama de contenedores C4
