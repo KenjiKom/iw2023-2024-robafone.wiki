@@ -6,4 +6,17 @@
 ## Diagrama de componentes C4
 ![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/C4/C4Components.png)
 # Diagramas de clases de UML
-![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/mcd.png)
+## Entidades
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/entityUML.png)
+## Repositorios
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/repositoryUML.png)
+## Servicios
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/serviceUML.png)
+## Autenticación
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/authenticationUML.png)
+## Seguridad
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/securityUML.png)
+## Front-office
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/frontofficeUML.png)
+## Back-office
+![](https://github.com/KenjiKom/iw2023-2024-robafone/blob/main/UML/backofficeUML.png)
