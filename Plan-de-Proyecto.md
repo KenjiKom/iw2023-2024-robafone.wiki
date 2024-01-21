@@ -54,4 +54,10 @@ Frameworks:
 
 Despliegue de proyecto:
  Amazon Web Services
+
+Modelado:
+ Drawio
+
+Interfaz (Mockups):
+ Balsamiq
  
